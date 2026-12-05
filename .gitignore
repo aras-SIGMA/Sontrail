@@ -1,0 +1,21 @@
+# Konfigurasi alat agent (lokal per mesin)
+.agents/
+.claude/
+.vibecode/
+skills-lock.json
+
+# Dependensi dan hasil build
+node_modules/
+dist/
+build/
+out/
+
+# Rahasia dan environment lokal
+.env
+.env.*
+!.env.example
+
+# File sistem operasi
+Thumbs.db
+desktop.ini
+.DS_Store
